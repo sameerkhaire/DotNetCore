@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\ecommerce_sk\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|solutionrelative:ecommerce_sk\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\ecommerce_sk\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|solutionrelative:ecommerce_sk\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\infrastructurelayer\\repository\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|solutionrelative:infrastructurelayer\\repository\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\corelayer\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\infrastructurelayer\\dbcontext\\dapperdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|solutionrelative:infrastructurelayer\\dbcontext\\dapperdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\ecommerce_sk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|solutionrelative:ecommerce_sk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\infrastructurelayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|solutionrelative:infrastructurelayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\corelayer\\mapper\\applicationusermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\mapper\\applicationusermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\corelayer\\servicecontract\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\servicecontract\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\corelayer\\validators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\validators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\ecommerce_sk\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|solutionrelative:ecommerce_sk\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\corelayer\\corelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\corelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\ecommerce_sk\\ecommerce_sk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0738CF72-1EF6-4C4F-B968-616C0D7757C7}|Ecommerce_SK\\Ecommerce_SK.csproj|solutionrelative:ecommerce_sk\\ecommerce_sk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\corelayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\corelayer\\entites\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7946432C-1286-406B-B94E-65413FFA22B8}|CoreLayer\\CoreLayer.csproj|solutionrelative:corelayer\\entites\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|c:\\users\\sameerkhaire(contrac\\source\\repos\\ecommerce_sk\\infrastructurelayer\\infrastructurelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{89AA462C-2EEC-4430-ABFE-86A98C2B0536}|InfrastructureLayer\\InfrastructureLayer.csproj|solutionrelative:infrastructurelayer\\infrastructurelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 250,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\ServiceCOntract\\IUserService.cs",
+              "RelativeDocumentMoniker": "CoreLayer\\ServiceCOntract\\IUserService.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\ServiceCOntract\\IUserService.cs",
+              "RelativeToolTip": "CoreLayer\\ServiceCOntract\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:12:58.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Ecommerce_SK\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\appsettings.Development.json",
+              "RelativeToolTip": "Ecommerce_SK\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T12:12:24.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "InfrastructureLayer\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\DependencyInjection.cs",
+              "RelativeToolTip": "InfrastructureLayer\\DependencyInjection.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAArwA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T11:06:44.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\appsettings.json",
+              "RelativeDocumentMoniker": "Ecommerce_SK\\appsettings.json",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\appsettings.json",
+              "RelativeToolTip": "Ecommerce_SK\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-13T11:01:24.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationUserMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Mapper\\ApplicationUserMappingProfile.cs",
+              "RelativeDocumentMoniker": "CoreLayer\\Mapper\\ApplicationUserMappingProfile.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Mapper\\ApplicationUserMappingProfile.cs",
+              "RelativeToolTip": "CoreLayer\\Mapper\\ApplicationUserMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T11:00:31.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Entites\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "CoreLayer\\Entites\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Entites\\ApplicationUser.cs",
+              "RelativeToolTip": "CoreLayer\\Entites\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T06:41:00.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InfrastructureLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\InfrastructureLayer.csproj",
+              "RelativeDocumentMoniker": "InfrastructureLayer\\InfrastructureLayer.csproj",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\InfrastructureLayer.csproj",
+              "RelativeToolTip": "InfrastructureLayer\\InfrastructureLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-13T06:35:52.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\RepoSitory\\UserRepo.cs",
+              "RelativeDocumentMoniker": "InfrastructureLayer\\RepoSitory\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\RepoSitory\\UserRepo.cs",
+              "RelativeToolTip": "InfrastructureLayer\\RepoSitory\\UserRepo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAD4vx4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T06:31:07.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Ecommerce_SK\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Ecommerce_SK\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T15:27:37.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DapperDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\DbContext\\DapperDbContext.cs",
+              "RelativeDocumentMoniker": "InfrastructureLayer\\DbContext\\DapperDbContext.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\InfrastructureLayer\\DbContext\\DapperDbContext.cs",
+              "RelativeToolTip": "InfrastructureLayer\\DbContext\\DapperDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAWwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T06:31:17.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "CoreLayer\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Services\\UserService.cs",
+              "RelativeToolTip": "CoreLayer\\Services\\UserService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAMwBUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T15:27:37.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginValidator.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Validators\\LoginValidator.cs",
+              "RelativeDocumentMoniker": "CoreLayer\\Validators\\LoginValidator.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\Validators\\LoginValidator.cs",
+              "RelativeToolTip": "CoreLayer\\Validators\\LoginValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T11:15:40.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "CoreLayer\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\DependencyInjection.cs",
+              "RelativeToolTip": "CoreLayer\\DependencyInjection.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T10:50:46.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CoreLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\CoreLayer.csproj",
+              "RelativeDocumentMoniker": "CoreLayer\\CoreLayer.csproj",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\CoreLayer\\CoreLayer.csproj",
+              "RelativeToolTip": "CoreLayer\\CoreLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-11T10:39:44.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Ecommerce_SK.csproj",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\Ecommerce_SK.csproj",
+              "RelativeDocumentMoniker": "Ecommerce_SK\\Ecommerce_SK.csproj",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\Ecommerce_SK.csproj",
+              "RelativeToolTip": "Ecommerce_SK\\Ecommerce_SK.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-11T10:32:30.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce_SK\\Program.cs",
+              "ToolTip": "C:\\Users\\SameerKhaire(Contrac\\source\\repos\\Ecommerce_SK\\Ecommerce_SK\\Program.cs",
+              "RelativeToolTip": "Ecommerce_SK\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T10:29:24.92Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
